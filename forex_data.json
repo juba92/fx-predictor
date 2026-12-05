@@ -25,26 +25,26 @@
       "D"
     ],
     "last_candle": "2026-12-04 22:00 UTC",
-    "candles_used": 524,
+    "candles_used": 516,
     "error": null
   },
   {
     "pair": "GBP/USD",
     "price": 1.29884,
     "direction": "DOWN",
-    "confidence": 51.2,
+    "confidence": 50.8,
     "tp": 1.29668,
     "sl": 1.30027,
     "tp_pips": 21.5,
     "sl_pips": 14.4,
-    "kelly_pct": 18.7,
+    "kelly_pct": 18.0,
     "atr": 0.00144,
     "rsi": 80.1,
     "zscore": 0.71,
     "macd_bull": true,
     "markov_state": "DDU",
-    "markov_p_up": 47.7,
-    "markov_obs": 65,
+    "markov_p_up": 48.4,
+    "markov_obs": 64,
     "ind_score": -0.005,
     "recent_candles": [
       "U",
@@ -54,26 +54,26 @@
       "U"
     ],
     "last_candle": "2026-12-04 22:00 UTC",
-    "candles_used": 524,
+    "candles_used": 516,
     "error": null
   },
   {
     "pair": "USD/JPY",
     "price": 160.70599,
     "direction": "DOWN",
-    "confidence": 51.1,
+    "confidence": 51.6,
     "tp": 160.42003,
     "sl": 160.89663,
     "tp_pips": 28.6,
     "sl_pips": 19.1,
-    "kelly_pct": 18.5,
+    "kelly_pct": 19.3,
     "atr": 0.19064,
     "rsi": 40.8,
     "zscore": -0.36,
     "macd_bull": false,
     "markov_state": "UUU",
-    "markov_p_up": 58.0,
-    "markov_obs": 88,
+    "markov_p_up": 57.0,
+    "markov_obs": 86,
     "ind_score": -0.171,
     "recent_candles": [
       "U",
@@ -83,14 +83,14 @@
       "U"
     ],
     "last_candle": "2026-12-04 21:00 UTC",
-    "candles_used": 521,
+    "candles_used": 513,
     "error": null
   },
   {
     "pair": "USD/CHF",
     "price": 0.8522,
     "direction": "DOWN",
-    "confidence": 57.7,
+    "confidence": 58.0,
     "tp": 0.85006,
     "sl": 0.85363,
     "tp_pips": 21.4,
@@ -101,8 +101,8 @@
     "zscore": 0.06,
     "macd_bull": false,
     "markov_state": "UUD",
-    "markov_p_up": 45.9,
-    "markov_obs": 74,
+    "markov_p_up": 45.2,
+    "markov_obs": 73,
     "ind_score": -0.214,
     "recent_candles": [
       "U",
@@ -112,26 +112,26 @@
       "D"
     ],
     "last_candle": "2026-12-04 21:00 UTC",
-    "candles_used": 523,
+    "candles_used": 515,
     "error": null
   },
   {
     "pair": "AUD/USD",
     "price": 0.65859,
     "direction": "UP",
-    "confidence": 50.9,
+    "confidence": 51.2,
     "tp": 0.65998,
     "sl": 0.65766,
     "tp_pips": 13.9,
     "sl_pips": 9.3,
-    "kelly_pct": 18.2,
+    "kelly_pct": 18.7,
     "atr": 0.00093,
     "rsi": 72.7,
     "zscore": 0.13,
     "macd_bull": true,
     "markov_state": "UDD",
-    "markov_p_up": 42.4,
-    "markov_obs": 66,
+    "markov_p_up": 43.1,
+    "markov_obs": 65,
     "ind_score": 0.158,
     "recent_candles": [
       "U",
@@ -141,7 +141,7 @@
       "D"
     ],
     "last_candle": "2026-12-04 23:00 UTC",
-    "candles_used": 526,
+    "candles_used": 518,
     "error": null
   },
   {
@@ -160,7 +160,7 @@
     "macd_bull": true,
     "markov_state": "UDU",
     "markov_p_up": 50.0,
-    "markov_obs": 86,
+    "markov_obs": 84,
     "ind_score": 0.235,
     "recent_candles": [
       "D",
@@ -170,26 +170,26 @@
       "U"
     ],
     "last_candle": "2026-12-04 23:00 UTC",
-    "candles_used": 526,
+    "candles_used": 518,
     "error": null
   },
   {
     "pair": "NZD/USD",
     "price": 0.5381,
     "direction": "DOWN",
-    "confidence": 50.2,
+    "confidence": 50.1,
     "tp": 0.53702,
     "sl": 0.53882,
     "tp_pips": 10.8,
     "sl_pips": 7.2,
-    "kelly_pct": 17.0,
+    "kelly_pct": 16.8,
     "atr": 0.00072,
     "rsi": 63.7,
     "zscore": -0.03,
     "macd_bull": true,
     "markov_state": "DDD",
-    "markov_p_up": 36.5,
-    "markov_obs": 104,
+    "markov_p_up": 36.9,
+    "markov_obs": 103,
     "ind_score": 0.211,
     "recent_candles": [
       "U",
@@ -199,7 +199,7 @@
       "D"
     ],
     "last_candle": "2026-12-04 23:00 UTC",
-    "candles_used": 526,
+    "candles_used": 518,
     "error": null
   }
 ]
