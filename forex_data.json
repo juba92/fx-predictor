@@ -25,26 +25,26 @@
       "U"
     ],
     "last_candle": "2026-12-18 22:00 UTC",
-    "candles_used": 505,
+    "candles_used": 502,
     "error": null
   },
   {
     "pair": "GBP/USD",
     "price": 1.27701,
     "direction": "UP",
-    "confidence": 50.7,
+    "confidence": 50.3,
     "tp": 1.27914,
     "sl": 1.27559,
     "tp_pips": 21.3,
     "sl_pips": 14.2,
-    "kelly_pct": 17.8,
+    "kelly_pct": 17.2,
     "atr": 0.00142,
     "rsi": 45.1,
     "zscore": -1.41,
     "macd_bull": false,
     "markov_state": "DUD",
-    "markov_p_up": 45.2,
-    "markov_obs": 62,
+    "markov_p_up": 44.3,
+    "markov_obs": 61,
     "ind_score": 0.105,
     "recent_candles": [
       "U",
@@ -54,7 +54,7 @@
       "D"
     ],
     "last_candle": "2026-12-18 22:00 UTC",
-    "candles_used": 505,
+    "candles_used": 502,
     "error": null
   },
   {
@@ -83,7 +83,7 @@
       "D"
     ],
     "last_candle": "2026-12-18 21:00 UTC",
-    "candles_used": 501,
+    "candles_used": 498,
     "error": null
   },
   {
@@ -112,7 +112,7 @@
       "D"
     ],
     "last_candle": "2026-12-18 21:00 UTC",
-    "candles_used": 504,
+    "candles_used": 501,
     "error": null
   },
   {
@@ -141,14 +141,14 @@
       "D"
     ],
     "last_candle": "2026-12-18 23:00 UTC",
-    "candles_used": 509,
+    "candles_used": 506,
     "error": null
   },
   {
     "pair": "USD/CAD",
     "price": 1.4423,
     "direction": "UP",
-    "confidence": 60.3,
+    "confidence": 60.0,
     "tp": 1.44452,
     "sl": 1.44082,
     "tp_pips": 22.2,
@@ -159,8 +159,8 @@
     "zscore": -0.41,
     "macd_bull": true,
     "markov_state": "UDD",
-    "markov_p_up": 57.6,
-    "markov_obs": 59,
+    "markov_p_up": 56.9,
+    "markov_obs": 58,
     "ind_score": 0.251,
     "recent_candles": [
       "U",
@@ -170,7 +170,7 @@
       "D"
     ],
     "last_candle": "2026-12-18 23:00 UTC",
-    "candles_used": 509,
+    "candles_used": 506,
     "error": null
   },
   {
@@ -199,7 +199,7 @@
       "U"
     ],
     "last_candle": "2026-12-18 22:00 UTC",
-    "candles_used": 508,
+    "candles_used": 505,
     "error": null
   }
 ]
