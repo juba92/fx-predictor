@@ -25,7 +25,7 @@
       "D"
     ],
     "last_candle": "2026-12-25 22:00 UTC",
-    "candles_used": 496,
+    "candles_used": 491,
     "error": null
   },
   {
@@ -54,7 +54,7 @@
       "U"
     ],
     "last_candle": "2026-12-25 22:00 UTC",
-    "candles_used": 497,
+    "candles_used": 492,
     "error": null
   },
   {
@@ -83,14 +83,14 @@
       "U"
     ],
     "last_candle": "2026-12-25 08:00 UTC",
-    "candles_used": 494,
+    "candles_used": 489,
     "error": null
   },
   {
     "pair": "USD/CHF",
     "price": 0.8611,
     "direction": "UP",
-    "confidence": 55.8,
+    "confidence": 55.3,
     "tp": 0.86279,
     "sl": 0.85998,
     "tp_pips": 16.9,
@@ -101,8 +101,8 @@
     "zscore": -1.49,
     "macd_bull": false,
     "markov_state": "DDD",
-    "markov_p_up": 55.8,
-    "markov_obs": 43,
+    "markov_p_up": 54.8,
+    "markov_obs": 42,
     "ind_score": 0.115,
     "recent_candles": [
       "D",
@@ -112,7 +112,7 @@
       "D"
     ],
     "last_candle": "2026-12-25 07:00 UTC",
-    "candles_used": 493,
+    "candles_used": 488,
     "error": null
   },
   {
@@ -141,7 +141,7 @@
       "D"
     ],
     "last_candle": "2026-12-25 23:00 UTC",
-    "candles_used": 516,
+    "candles_used": 511,
     "error": null
   },
   {
@@ -170,7 +170,7 @@
       "D"
     ],
     "last_candle": "2026-12-25 23:00 UTC",
-    "candles_used": 516,
+    "candles_used": 511,
     "error": null
   },
   {
@@ -199,7 +199,7 @@
       "D"
     ],
     "last_candle": "2026-12-25 22:00 UTC",
-    "candles_used": 509,
+    "candles_used": 504,
     "error": null
   }
 ]
